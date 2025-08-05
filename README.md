@@ -16,29 +16,8 @@ Apaixonado por arquitetura limpa, modularização, boas práticas e código de q
 - Testes unitários e de integração
 - Firebase, RESTful APIs, WebSockets
 - CI/CD com GitHub Actions
+- Datadog e Google Analitycs
 
----
-
-## 📂 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|--------|-----------|-------------|
-| [TOTP Auth App](https://github.com/MarciohsjOliveira/flutter_totp_auth) *(em construção)* | App de autenticação com 2FA (Time-Based OTP), arquitetura limpa e testes | Flutter, Bloc, Dio, Dartz, CI/CD |
-| [Crypto Dashboard](https://github.com/MarciohsjOliveira/crypto_dashboard) *(em breve)* | Dashboard de moedas com atualização via WebSocket e gráficos | Flutter, WebSocket, Bloc, fl_chart |
-| [Native Bridge](https://github.com/MarciohsjOliveira/flutter_native_bridge) *(em breve)* | Comunicação entre Flutter e código nativo com Kotlin e Swift | Flutter, MethodChannel, Swift, Kotlin |
-
-> ⚠️ Repositórios serão atualizados durante minha fase de realocação – acompanhe!
-
----
-
-## 👨‍💼 Sobre mim
-
-- 💼 Atualmente disponível para novos desafios Mobile (Flutter)
-- 📍 Baseado em Jundiaí/SP – trabalho remoto ou híbrido
-- 🎯 Busco posições que valorizem boas práticas, arquitetura e autonomia
-- 💸 Faixa salarial de interesse: até R$14.000
-
----
 
 ## 📫 Contato
 
